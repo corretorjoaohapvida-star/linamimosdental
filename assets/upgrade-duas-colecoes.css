@@ -1,0 +1,7 @@
+/* Second collection offered separately from the main pack. */
+#colecao-upgrade-dialog{position:fixed;inset:0;margin:auto;width:calc(100% - 28px);max-width:760px;max-height:calc(100dvh - 28px);padding:0;border:1px solid #f1c9da;border-radius:24px;background:#fff9fc;color:#412c3a;box-shadow:0 25px 90px #30132366;overflow:hidden}
+#colecao-upgrade-dialog[open]{display:flex;flex-direction:column}
+#colecao-upgrade-dialog::backdrop{background:#231721b8}
+#colecao-upgrade-dialog :focus-visible{outline:3px solid #8e245a;outline-offset:3px}
+@media(max-width:600px){#colecao-upgrade-dialog{width:calc(100% - 16px);max-height:calc(100dvh - 16px);border-radius:18px}}
+@media(max-height:550px){#colecao-upgrade-dialog{max-height:calc(100dvh - 12px)}}

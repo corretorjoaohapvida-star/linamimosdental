@@ -1,0 +1,42 @@
+@font-face {
+  font-family: 'Dancing Script';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("optimized/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7B7y0HTQ-b311450975-3867a2d406.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Dancing Script';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("optimized/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7B1i0HTQ-346ecb58b3-e985a0666d.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("optimized/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-bcc2c8b38b-9e4e92e672.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("optimized/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-b6b3e4f2bb-8c46a51cb9.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("optimized/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-b931b96dad-3ccb127c7c.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("optimized/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC70w-0463e08122-c1115bdcb6.woff2") format('woff2');
+}

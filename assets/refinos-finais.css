@@ -1,0 +1,26 @@
+/* Compact closing statement, like the approved Caderneta reference. */
+body.aluninha #renda-com-papelaria .income-simple-conclusion{box-sizing:border-box;max-width:576px;margin:24px auto 0;padding:18px 24px;border:0;border-radius:28px;background:#ffedf2;color:#402831;font-family:inherit;font-size:13px;font-weight:500;line-height:1.6;text-align:center}
+body.aluninha #renda-com-papelaria .income-simple-conclusion strong{font-size:inherit;font-weight:650;color:inherit;display:inline}
+body.aluninha #renda-com-papelaria .compact-sales-summary{border-top:0;margin-top:32px;padding-top:0}
+body.aluninha #renda-com-papelaria .compact-sales-summary .sec-head h3{font-size:21px;line-height:1.4}
+/* One compact dark card, with every price kept on its own intended line. */
+body.aluninha #bonus-coletiva .bonus-total-ref{box-sizing:border-box;max-width:576px;margin:28px auto 16px;padding:27px 25px 25px;border:0;border-radius:28px;background:#351726;color:#fff;box-shadow:0 20px 34px #35172626;text-align:center}
+body.aluninha #bonus-coletiva .bonus-total-ref p{margin:0;color:inherit}
+body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-title{font-size:13px;font-weight:500;line-height:1.7;margin-bottom:13px;color:#f4e8ed}
+body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-anchor{font-size:13px;font-weight:400;line-height:1.6;margin-bottom:9px;color:#fff}
+body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-anchor s{display:inline;color:inherit;white-space:nowrap;text-decoration-thickness:1px}
+body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-price{font-family:Georgia,'Times New Roman',serif;font-size:clamp(25px,5vw,32px);font-weight:700;line-height:1.3;white-space:nowrap;color:#e8bf69;margin:7px 0 5px}
+body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-price strong{display:inline;font:inherit;line-height:inherit;color:inherit}
+body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-condition{font-size:11px;line-height:1.6;font-weight:400;color:#dac3ce;margin-top:4px}
+/* A small outgoing attachment strip inside the WhatsApp conversation. */
+body.aluninha .wa-card-after .wa-media-bubble{width:calc(100% - 20px);margin-left:20px;padding:5px;overflow:hidden;align-self:flex-end;border-radius:11px;border-top-right-radius:3px}
+body.aluninha .wa-media-carousel{--va-slide-h:150px;--va-gap:5px;width:100%;max-width:100%;padding:0;border-radius:7px;background:transparent}
+body.aluninha .wa-media-carousel .va-track{gap:5px}
+body.aluninha .wa-media-carousel .va-slide{width:120px;flex:0 0 120px;height:150px;aspect-ratio:4/5;border-radius:6px;background:#fff;box-shadow:none}
+body.aluninha .wa-media-carousel .va-slide img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px;padding:0}
+body.aluninha .wa-media-carousel:before,body.aluninha .wa-media-carousel:after{display:none}
+body.aluninha .wa-media-caption{display:block;padding:6px 5px 3px;font-size:10px;line-height:1.5;color:#33553a;text-align:left}
+body.aluninha .before-after-pair img{height:auto;aspect-ratio:4/5;object-fit:contain}
+body.aluninha .before-after-pair figure+figure img{background:#fff8f5;border-radius:14px}
+@media(max-width:760px){body.aluninha #renda-com-papelaria .income-simple-conclusion{font-size:12px;padding:17px 18px;line-height:1.65;border-radius:24px}body.aluninha #renda-com-papelaria .compact-sales-summary .sec-head h3{font-size:20px}body.aluninha #bonus-coletiva .bonus-total-ref{padding:23px 17px 22px;border-radius:25px}body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-title{font-size:12px;margin-bottom:12px}body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-anchor{font-size:12px}body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-price{font-size:27px}body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-condition{font-size:10px}}
+@media(max-width:350px){body.aluninha #bonus-coletiva .bonus-total-ref .bonus-total-price{font-size:24px}.wa-media-carousel{--va-slide-h:140px}body.aluninha .wa-media-carousel .va-slide{width:112px;flex-basis:112px;height:140px}}
